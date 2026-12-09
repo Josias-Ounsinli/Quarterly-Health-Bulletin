@@ -13,6 +13,10 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.address=0.0.0.0 --server.port=9999
 ```
 
+## App URL
+
+[Quarterly Health Bulletin](https://quarterly-health-bulletin-by-josias-ounsinli.streamlit.app/)
+
 ## How to review the results
 
 Start with Q3 2024 in Overview. Then open Explore the data to see why some
